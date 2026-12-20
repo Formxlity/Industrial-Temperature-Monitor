@@ -1,5 +1,7 @@
 # MotorCheck | 电机温度监测练习
 
+**简体中文** · [English](README.en.md) · [运行演示](#运行第一条曲线) · [导出 Excel](#保存到-excel)
+
 用 Python 模拟电机测温，记录每次读数，统计状态变化，生成温度曲线和 Excel 报表。
 
 ![A01 电机模拟温度曲线，9 次采样，峰值 90°C，状态变化 6 次](docs/demo.svg)
